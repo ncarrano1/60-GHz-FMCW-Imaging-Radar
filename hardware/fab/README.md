@@ -32,6 +32,8 @@ placement file.
 
 ## Check before paying
 
+- The board carries no order-number marker. In JLCPCB's order form, choose to remove the order number (this can cost
+  extra); otherwise JLCPCB prints it wherever it likes, possibly in the battery bay or the test-point labels.
 - Check every part's position and rotation in JLCPCB's placement preview, on both sides. The file uses KiCad's
   angles, and KiCad and JLCPCB disagree on the zero angle of some packages (SOT-23, TSSOP, LQFP, the USB-C receptacle,
   the radar BGA).

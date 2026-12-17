@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
-%TF.CreationDate,2026-12-17T15:18:37-08:00*%
+%TF.CreationDate,2026-12-17T15:36:03-08:00*%
 %TF.ProjectId,fmcw_radar,666d6377-5f72-4616-9461-722e6b696361,A*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Copper,L2,Inr*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-17 15:18:37*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-17 15:36:03*
 %MOMM*%
 %LPD*%
 G01*
