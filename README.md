@@ -5,8 +5,8 @@ computer mouse, and the image builds up live on its screen. There are no motors 
 
 ![Concept drawing](docs/images/concept.png)
 
-> **Status: design phase.** Parts are chosen and the imaging has been simulated. Nothing has been built
-> or measured yet, and every radar image in this repo is simulated.
+> **Status: design phase.** The schematic, a routed PCB layout with JLCPCB fab files, and a 3D-printable housing are
+> drafted and waiting for review. Nothing has been built or measured yet, and every radar image in this repo is simulated.
 
 ![Simulated live display](docs/images/live_display.png)
 
@@ -85,8 +85,9 @@ sensor drift is an assumed value. Expect real images to be rougher.
 
 - [x] Simulate the imaging and the hand tracking
 - [x] Choose parts
-- [ ] Schematic
-- [ ] PCB layout
+- [x] Schematic (draft, in review): [hardware/kicad](hardware/kicad)
+- [x] PCB layout (draft, in review): 4 layers, same outline as the display. Fab files in [hardware/fab](hardware/fab)
+- [x] Housing, first pass: [mechanical/housing](mechanical/housing)
 - [ ] Order and assemble
 - [ ] Firmware: radar readout, tracking, live image
 - [ ] First real image

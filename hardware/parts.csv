@@ -7,14 +7,17 @@ RO80000120,80 MHz radar clock,1,JLCPCB,C19173204,In stock,2026-12-17
 BQ25185DLHR,Battery charger,1,JLCPCB,C19725033,"4,925 in stock",2026-12-17
 TPS63802DLAR,3.3 V buck-boost,1,JLCPCB,C2845237,"25,229 in stock",2026-12-17
 TPS61023DRLR,5 V boost for display,1,JLCPCB,C919459,"30,063 in stock",2026-12-17
+FXL0420-R47-M,0.47 uH inductor for the 3.3 V buck-boost,1,JLCPCB,C167200,"7,279 in local snapshot","2026-11-24 (local snapshot, not live)"
+FTC303020D1R0MBCA,1 uH inductor for the 5 V boost,1,JLCPCB,C7423316,"20,267 in local snapshot","2026-11-24 (local snapshot, not live)"
+MSK12C02,Power slide switch,1,JLCPCB,C431540,"206,716 in local snapshot","2026-11-24 (local snapshot, not live)"
 TPS7A2018PDQNR,1.8 V regulator for radar,1,JLCPCB,C2878130,53 in stock (C36996449 is a backup),2026-12-17
-TLV70019DDCR,1.9 V regulator for mouse sensors,1,JLCPCB,C2862411,Not checked live,
+TLV70019DDCR,1.9 V regulator for mouse sensors,1,JLCPCB,C2862411,"5,724 in local snapshot","2026-11-24 (local snapshot, not live)"
 TYPE-C-31-M-12,USB-C connector,1,JLCPCB,C165948,"171,090 in stock",2026-12-17
-USBLC6-2SC6,USB ESD protection,1,JLCPCB,C2687116,Not checked live,
-XXGCCLNANF-25M,25 MHz crystal for STM32,1,JLCPCB,C124306,Not checked live,
+USBLC6-2SC6,USB ESD protection,1,JLCPCB,C2687116,"58,349 in local snapshot","2026-11-24 (local snapshot, not live)"
+XXGCCLNANF-25M,25 MHz crystal for STM32,1,JLCPCB,C124306,"2,288 in local snapshot","2026-11-24 (local snapshot, not live)"
 20021121-00010C4LF,2x5 1.27 mm ST-LINK header,1,JLCPCB,C150517,In stock,2026-12-17
-PM254-1-14-Z-8.5,1x14 2.54 mm socket for display,1,JLCPCB,C2897377,Not checked live,
-Battery connector,LiPo plug,1,JLCPCB,TBD,Not chosen,
+PM254-1-14-Z-8.5,1x14 2.54 mm socket for display,1,JLCPCB,C2897377,"16,394 in local snapshot","2026-11-24 (local snapshot, not live)"
+S2B-PH-SM4-TB (JST PH 2-pin SMD),LiPo plug,1,JLCPCB,C295747,"36,072 in local snapshot; 3 seen live on 2026-12-17, recheck","2026-11-24 (local snapshot, not live)"
 "Hosyond 4.0"" touch display",ST7796S SPI display,1,Amazon,TBD,Plugs in by hand,
 LM19-LSI,Lens for PMW3360,2,TBD,TBD,Drops in without solder,
-3.7 V LiPo battery,Power,1,TBD,TBD,Not chosen,
+3.7 V LiPo battery,Power,1,TBD,TBD,"Up to 8 x 40 x 55 mm (804050 size) fits on top of the board between the sensors; JST PH 2.0 lead, check polarity",
