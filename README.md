@@ -60,8 +60,8 @@ they disagree by 6%.
 | 4.0" ST7796S touch display | Live image, plugs in on top |
 | USB-C, charger and 3.7 V LiPo | Portable power |
 
-The board is meant to be fully assembled by JLCPCB, apart from the plug-in display and two drop-in sensor
-lenses. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's pinout and dimensions are in
+The board is meant to be assembled by JLCPCB, apart from the plug-in display and the two mouse sensors, which are
+soldered by hand, and their drop-in lenses. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's pinout and dimensions are in
 [docs/display.md](docs/display.md).
 
 ## Run the simulations

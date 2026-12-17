@@ -5,7 +5,8 @@ rules to follow when working on the hardware or firmware.
 
 ## Requirements
 
-- Fully assembled by JLCPCB. The only exceptions are the plug-in display and the two drop-in LM19-LSI lenses.
+- Assembled by JLCPCB, except the plug-in display, the two drop-in LM19-LSI lenses and the two PMW3360 sensors,
+  which are soldered by hand after the board arrives (decided 2026-12-17; steps in hardware/fab/README.md).
 - No motors, gantry or external tracking.
 - The optical sensors sit directly on the board, not on breakouts.
 - One processor: the STM32 drives everything, including the display.
@@ -74,22 +75,23 @@ Check these against the datasheets before ordering:
 
 - [x] Clock jitter: TROQ's RO series datasheet gives 1 ps max from 12 kHz to 20 MHz, which meets Infineon's 1 ps
   (BGT60UTR11AIP datasheet V1.4, Table 6, p.13).
-- [ ] RO80000120 supply voltage: the RO series sheet offers 1.8, 2.5, 2.8, 3.3 and 5 V and doesn't decode the part
-  number. The board powers it from the 1.8 V radar rail, so it can't drive OSC_CLK past its 2.0 V limit (Table 5,
-  p.12), but confirm it runs at 1.8 V.
+- [x] RO80000120 supply voltage: JLCPCB's listing for C19173204 gives a 1.8 to 3.3 V supply (checked 2026-12-17).
+  The TROQ RO series sheet doesn't decode the part number. The board powers it from the 1.8 V radar rail, so it can't
+  drive OSC_CLK past its 2.0 V limit (Table 5, p.12).
 - [ ] Infineon lists a 0.2 m minimum range for the radar. It is not in datasheet V1.4, so it must come from another
   document. Closer targets may not work.
 - [x] The radar radiates from the top of the package (Fig 54, p.121). The datasheet gives no board keepout; it says the
   housing changes the antenna behaviour and asks for an end-of-line test (p.125).
 - [x] PMW3360: lens flange 2.4 mm above the surface (Table 3, p.14), PCB 1.60 mm (Fig 4, p.6), board cutout per Fig 3
   (p.5, built into the footprint), VDDIO 1.8 to 3.6 V (Table 3, p.14).
-- [ ] PMW3360 assembly: PixArt calls for wave soldering in a fixture that shields the sensor body, with kapton over the
-  optics (p.11). Ask JLCPCB how they will solder it.
+- [x] PMW3360 assembly: soldered by hand instead of PixArt's shielded wave soldering (p.11). Both footprints are marked
+  "exclude from position files", so they are not in the JLCPCB BOM or placement file. Leads take 260 C for 7 s at most
+  (p.14), and Fig 4 (p.6) puts the top of the package 2.41 mm above the top of the board.
 - [ ] Radar decoupling: only VDDAD 1 uF and VAREF 470 nF come from the datasheet (Fig 46, p.108). Infineon's application
   board schematic is "available on request". Compare against it before ordering.
 - [ ] Battery connector: kept C295747 (JST PH 2-pin SMD). The local JLCPCB snapshot (2026-11-24) lists 36,072 in stock,
   but parts.csv recorded 3 on 2026-12-17. Check live, and check the polarity of the chosen LiPo.
-- [ ] Radar chip and PMW3360 are both JLCPCB pre-order parts. Their price and lead time are not final.
+- [ ] The radar chip is a JLCPCB pre-order part. Its price and lead time are not final.
 - [ ] JLCPCB placement preview: check every part's rotation on both sides before paying (hardware/fab/README.md).
 - [ ] Compare a real display with docs/display.md before ordering the board. The board and housing assume header pin 1
   at the top edge (y = 13.93 mm on the board) and a visible area centred on the module.

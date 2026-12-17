@@ -2,7 +2,7 @@ Part,Job,Qty,Source,Source part number,Availability,Checked
 BGT60UTR11AIPXUMA1,60 GHz radar,1,JLCPCB,C21230524,Pre-order,2026-12-17
 STM32H743VIT6,Microcontroller,1,JLCPCB,C114409,398 in stock,2026-12-17
 SN74AXC4T774PWR,3.3 V to 1.8 V level shifter,2,JLCPCB,C1849453,"2,413 in stock",2026-12-17
-PMW3360DM-T2QU,Optical mouse sensor,2,JLCPCB,C20612443,Pre-order,2026-12-17
+PMW3360DM-T2QU,Optical mouse sensor,2,eBay or AliExpress (soldered by hand),Sold with the LM19-LSI lens,"US breakout to desolder, est. 4-9 days; bare set from China, est. 7-13 days. JLCPCB C20612443 is pre-order, LCSC 0",2026-12-17
 RO80000120,80 MHz radar clock,1,JLCPCB,C19173204,In stock,2026-12-17
 BQ25185DLHR,Battery charger,1,JLCPCB,C19725033,"4,925 in stock",2026-12-17
 TPS63802DLAR,3.3 V buck-boost,1,JLCPCB,C2845237,"25,229 in stock",2026-12-17
@@ -19,5 +19,5 @@ XXGCCLNANF-25M,25 MHz crystal for STM32,1,JLCPCB,C124306,"2,288 in local snapsho
 PM254-1-14-Z-8.5,1x14 2.54 mm socket for display,1,JLCPCB,C2897377,"16,394 in local snapshot","2026-11-24 (local snapshot, not live)"
 S2B-PH-SM4-TB (JST PH 2-pin SMD),LiPo plug,1,JLCPCB,C295747,"36,072 in local snapshot; 3 seen live on 2026-12-17, recheck","2026-11-24 (local snapshot, not live)"
 "Hosyond 4.0"" touch display",ST7796S SPI display,1,Amazon,TBD,Plugs in by hand,
-LM19-LSI,Lens for PMW3360,2,TBD,TBD,Drops in without solder,
+LM19-LSI,Lens for PMW3360,2,Comes with the PMW3360,-,Drops in without solder,2026-12-17
 3.7 V LiPo battery,Power,1,TBD,TBD,"Up to 8 x 40 x 55 mm (804050 size) fits on top of the board between the sensors; JST PH 2.0 lead, check polarity",

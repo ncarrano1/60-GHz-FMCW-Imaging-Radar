@@ -1999,7 +1999,7 @@
 				(path "/d9133739-e1e7-4e9b-a2f9-39f2540bbef3/8e3596a0-999f-455d-bd46-45f538d94f28"
 					(reference "R28")
 					(unit 1)))))
-	(text "Notes (PMW3360DM-T2QU datasheet v1.50):\n- Pins: Table 1 p.3. VDD 1.8-2.1 V, VDDIO 1.8-3.6 V and >= VDD (Table 3 p.14): VDDIO on 3.3 V, so no level shifter. SPI <= 2 MHz.\n- VDDPIX 4.7 uF + 100 nF and LED_P 39R to 1.9 V follow the reference schematic Fig 11 p.13. MISO 10k pull-up as in Fig 11.\n- Mechanics (Fig 3 p.5, Fig 4 p.6): 1.60 mm PCB, cutout in the footprint, lens flange 2.4 mm above the surface, PCB top 7.4 mm above it.\n- Assembly (p.11): PixArt calls for wave soldering in a fixture that shields the body, and kapton tape over the optics. Confirm with JLCPCB.\n- Left sensor = L, right sensor = R. Place them as far apart as the 108 mm board allows (CLAUDE.md)."
+	(text "Notes (PMW3360DM-T2QU datasheet v1.50):\n- Pins: Table 1 p.3. VDD 1.8-2.1 V, VDDIO 1.8-3.6 V and >= VDD (Table 3 p.14): VDDIO on 3.3 V, so no level shifter. SPI <= 2 MHz.\n- VDDPIX 4.7 uF + 100 nF and LED_P 39R to 1.9 V follow the reference schematic Fig 11 p.13. MISO 10k pull-up as in Fig 11.\n- Mechanics (Fig 3 p.5, Fig 4 p.6): 1.60 mm PCB, cutout in the footprint, lens flange 2.4 mm above the surface, PCB top 7.4 mm above it.\n- Assembly (p.11): soldered by hand after JLCPCB assembly, so they are not in the JLCPCB BOM or placement file. Keep flux off the body and the kapton on the optics until final assembly.\n- Left sensor = L, right sensor = R. Place them as far apart as the 108 mm board allows (CLAUDE.md)."
 		(exclude_from_sim no)
 		(at 15.24 228.6 0)
 		(effects

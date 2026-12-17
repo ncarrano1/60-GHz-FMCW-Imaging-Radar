@@ -6,6 +6,9 @@ Run with KiCad's own Python, from this folder:
 
 Positions are relative to the board's drill/place origin (its lower-left corner) with y up, the same origin the
 Gerbers and drill files use. Rotations are KiCad's: check them in JLCPCB's placement preview.
+
+Footprints marked "Exclude from BOM" or "Exclude from position files" are left out of both files. That covers the
+test points, fiducials and holes, and the two PMW3360 sensors (U11, U12), which are soldered by hand after delivery.
 """
 import csv
 import re
@@ -26,7 +29,7 @@ def sort_key(fp):
 groups = {}
 placements = []
 for fp in sorted(board.GetFootprints(), key=sort_key):
-    if fp.IsExcludedFromBOM():
+    if fp.IsExcludedFromBOM() or fp.IsExcludedFromPosFiles():
         continue
     ref = fp.GetReference()
     lcsc = fp.GetFieldText('LCSC') if fp.HasField('LCSC') else ''

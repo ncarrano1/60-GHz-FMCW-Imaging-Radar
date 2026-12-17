@@ -11,6 +11,7 @@ __pycache__/
 *.lck
 fp-info-cache
 _autosave-*
+.history/
 ~*
 
 # macOS

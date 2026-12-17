@@ -936,7 +936,7 @@
 			)
 		)
 		(path "/8e3596a0-999f-455d-bd46-45f538d94f28/f3bc2de6-2ac0-4b94-ad5c-c5ae64fad9fe")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 -1.5)
@@ -3690,7 +3690,7 @@
 			)
 		)
 		(path "/8e3596a0-999f-455d-bd46-45f538d94f28/15133f62-3da6-4d58-82ca-2ef6a2416dc3")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 -1.5)
