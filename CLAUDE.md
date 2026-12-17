@@ -5,24 +5,32 @@ rules to follow when working on the hardware or firmware.
 
 ## Requirements
 
-- Assembled by JLCPCB, except the plug-in display and the two PMW3360 sensor breakout boards, which are wired in by
-  hand (decided 2026-12-17; steps in hardware/fab/README.md).
+- Fully assembled by JLCPCB. The only exceptions are the plug-in display and the two drop-in LM19-LSI lenses.
 - No motors, gantry or external tracking.
-- The optical sensors are randware.us PMW3360 breakout boards (sensor, regulator and LM19-LSI lens fitted) in the
-  housing floor under the main board, wired to it (decided 2026-12-17; replaces sensors soldered to the board).
+- The optical sensors sit directly on the board, not on breakouts: the PMW3360DM-T2QU is a JLCPCB pre-order part
+  (C20612443, about $2.49 each, minimum 4), far cheaper than breakout boards (decided 2026-12-17).
 - One processor: the STM32 drives everything, including the display.
 - Programmed over the 2x5 1.27 mm ST-LINK header (pinout below).
 
 ## Design decisions
 
 - **Radar:** BGT60TR13C (BGT60TR13CE6327XUMA1, JLCPCB C3606641): 1 TX, 3 RX, antennas in the package. Chosen on
-  2026-12-17 because JLCPCB stocks it (234 that day); the BGT60UTR11AIP it replaces was JLCPCB pre-order only. Future
-  Electronics lists this orderable part as active; DigiKey lists the BGT60TR13CSWXUMA1 variant as obsolete, so buy
-  enough for the builds you plan. Page numbers below are from datasheet V2.4.9 (2023-11-21).
+  2026-12-17 because JLCPCB stocks it (234 that day); the BGT60UTR11AIP it replaces was JLCPCB pre-order only.
+  Infineon's product page marks the BGT60TR13C end of life, so buy enough for the builds you plan. Page numbers
+  below are from datasheet V2.4.9 (2023-11-21); "UG091722" is Infineon's BGT60TR13C shield user guide, rev 2.50.
   - I/O follows VDDD at 1.8 V, and every supply and I/O pin has an absolute maximum of 2.0 V (Table 4, p.11), so every
     signal goes through a level shifter.
-  - Needs a 75 to 85 MHz (not 78 MHz) 1.8 V CMOS clock with 1 ps phase jitter (12 kHz to 20 MHz) and rise/fall of
-    2 ns or less (p.12, Table 54 p.82). The board uses 80 MHz.
+  - Needs a 75 to 85 MHz (not 78 MHz) 1.8 V CMOS clock, 45 to 55 % duty, 1 ps phase jitter (12 kHz to 20 MHz)
+    (Table 5, p.12). The datasheet gives two rise/fall limits: 6 ns (Table 5, p.12) and 2 ns (Table 54, p.82).
+  - Clock: TXC 7X80000600 (C5203597), 80 MHz, 1.8 V, 1.0 ps max jitter, 45 to 55 % duty, 5 ns max rise/fall at
+    15 pF. It meets 6 ns, not 2 ns; no in-stock 1.8 V part met both 2 ns and 1 ps. It drives OSC_CLK through
+    150 ohm, as on Infineon's shield (UG091722 Fig 7, p.10), which slows the edge further. The guide says to tune that
+    resistor on the real board: higher if a ghost target shows at short range, lower if phase noise is poor.
+  - Decoupling copies the shield's pi filters (UG091722 Fig 6, p.9): 10 uF, ferrite, then 1 to 10 uF at the ball, one
+    filter per domain plus one for the oscillator. Ferrites must carry 200 mA below 0.25 ohm (p.9): TDK
+    MPZ1608S601A (C107335), 1 A. VAREF 470 nF is Cb2 in the datasheet (Fig 69, p.90).
+  - Infineon's product page gives a 0.2 to 15 m detection range and 90 degree field of view. The 0.2 m minimum is not
+    in the datasheet; the lid sits closer than that, so the fast-chirp plan below matters.
   - 1.8 V supplies draw up to 230 mA (Table 6, p.12). VDDLF needs 3.3 V for the full 5.5 GHz chirp (Table 54, p.82).
   - SPI runs up to 50 MHz at VDDD 1.71 to 1.89 V (Table 47, p.69). FIFO is 8192 words of 24 bits (p.6).
   - Package PG-VF2BGA-40-1: 6.5 x 5.0 mm, 40 balls, 0.5 mm pitch, all on the perimeter (Fig 82, p.109). JLCPCB
@@ -36,14 +44,12 @@ rules to follow when working on the hardware or firmware.
   40 kHz. The BGT60TR13C's high-pass filter options are 20, 40, 70 and 80 kHz (Table 56, p.88) and its anti-alias
   filter sits at 500 kHz (Table 58). Plan on 80 kHz. 400 MHz/us is the chip's maximum chirp slope (Table 54, p.82).
 - **Mouse sensors:** one each side of the radar, 5 cm apart in the simulation. Farther apart measures twist better, so
-  use the space the 108 mm board gives. They are randware.us PMW3360 breakout boards (23.5 x 33 mm, 1.6 mm thick,
-  8 pins at 2.54 mm: GND, VIN, nCS, MISO, MOSI, SCLK, MOTION, nRESET).
-  - They sit 68 mm apart in pockets in the housing floor, under the main board. The lens flange sits 2.4 mm above the
-    surface (2.2 to 2.6 mm works), so each breakout's PCB bottom is 5.80 mm above it and its top 7.40 mm (PMW3360
-    datasheet v1.50 Fig 4, p.6, and Table 3, p.14). The main board sits 11.4 mm above the surface, over them.
-  - JP1 on each breakout bridged 1-2 for 3.3 V logic; VIN from +3V3 (3.6 V max), so no level shifter. SPI is limited
-    to 2 MHz. The sensor draws 16 to 37 mA running and 10 uA in shutdown (p.16), so VIN is not switched.
-  - J5 and J6 on the main board are 8 plated holes each, over the breakout headers, for wires. No part is fitted there.
+  use the space the 108 mm board gives. Through-hole parts, body on top, looking down through a board cutout.
+  - The board places them 68 mm apart. The lens flange sits 2.4 mm above the surface, the PCB must be 1.60 mm thick and
+    its top sits 7.40 mm above the surface (PMW3360 datasheet v1.50 Fig 4, p.6, and Table 3, p.14).
+  - VDDIO accepts 1.8 to 3.6 V (Table 3, p.14), so the sensors talk to the STM32 at 3.3 V with no level shifter.
+    SPI is limited to 2 MHz.
+  - The lens fills the underside below each sensor, so its supply parts sit on top beside the pins.
 - **No gyro:** simulation showed it only helps when the two mouse sensors disagree by several percent.
 - **Display touch lines are pulled up to 5 V** on the display module. Put CTP_SDA and CTP_SCL on 5 V-tolerant STM32 pins,
   and let the STM32 enable the 5 V boost so those lines are never at 5 V while the STM32 is unpowered.
@@ -61,10 +67,8 @@ rules to follow when working on the hardware or firmware.
   - The display covers the whole top side, so the title and JLCPCB's order-number marker sit in the battery bay there.
   - The schematic is generated by a script (wired, no global labels, sheet pins between pages); after any change,
     run ERC and compare the netlist with the board before ordering.
-- **Housing:** mechanical/housing. The floor doubles as PixArt's base plate (datasheet p.10) for the breakouts'
-  lenses. Its script works in a right-handed frame with z up, so board y is flipped (y = 60.88 - y_board). The
-  breakouts' hole positions and lens position are not published: each is clamped by two M2 screws at its short edges,
-  and LENS_DX/LENS_DY in housing.py must be set from a real board before printing.
+- **Housing:** mechanical/housing. The floor doubles as PixArt's base plate (datasheet p.10). Its script works in a
+  right-handed frame with z up, so board y is flipped (y = 60.88 - y_board).
 
 ## Schematic and layout preferences
 
@@ -88,23 +92,29 @@ ST-LINK header, 2x5 1.27 mm:
 
 Check these against the datasheets before ordering:
 
-- [x] Clock jitter: TROQ's RO series datasheet gives 1 ps max from 12 kHz to 20 MHz, which meets Infineon's 1 ps
-  (BGT60TR13C datasheet V2.4.9, p.12).
-- [x] RO80000120 supply voltage: JLCPCB's listing for C19173204 gives a 1.8 to 3.3 V supply (checked 2026-12-17).
-  The TROQ RO series sheet doesn't decode the part number. The board powers it from the 1.8 V radar rail, so it can't
-  drive OSC_CLK past its 2.0 V limit (Table 4, p.11).
-- [ ] RO80000120 rise/fall time: the BGT60TR13C wants 2 ns or less on its reference clock (Table 54, p.82). The TROQ
-  series sheet doesn't give it for this part.
-- [ ] Infineon's product pages quote a minimum range that is not in the datasheet. Find it for the BGT60TR13C; closer
-  targets may not work.
+- [x] Clock jitter: the TXC 7X80000600 gives 1.0 ps max from 12 kHz to 20 MHz, which meets Infineon's 1 ps
+  (BGT60TR13C datasheet V2.4.9, Table 5, p.12).
+- [x] Clock supply: the 7X80000600 is a 1.8 V part, fed from the 1.8 V rail through its own filter (UG091722 Fig 7,
+  p.10), so it can't drive OSC_CLK past the 2.0 V limit (Table 4, p.11).
+- [ ] Clock rise/fall: 5 ns max meets Table 5's 6 ns but not Table 54's 2 ns (p.82). Infineon's own shield slows the
+  edge with 150 ohm. On the first board, measure phase noise and check the range-Doppler map for a ghost target,
+  and tune R21 as UG091722 p.10 says.
+- [x] Minimum range: Infineon's product page gives 0.2 m (not in the datasheet). Closer targets may not work.
 - [x] The radar radiates from the top of the package (Fig 80, p.108). The datasheet gives no board keepout.
-- [x] Radar chip in stock: BGT60TR13C, 234 at JLCPCB on 2026-12-17. End-of-life risk noted above.
-- [ ] Radar decoupling: only VDDA 1 uF (Cb1) and VAREF 470 nF (Cb2) come from the datasheet (Fig 69, p.90). Infineon's
-  application board, the reference for every specified value, is "available on request" (p.11). Compare against it.
-- [ ] Measure a PMW3360 breakout: lens centre and header position relative to its outline. Set LENS_DX/LENS_DY in
-  mechanical/housing/housing.py, and check the breakout's header lies under J5/J6.
-- [ ] Battery connector: kept C295747 (JST PH 2-pin SMD). The local JLCPCB snapshot (2026-11-24) lists 36,072 in stock,
-  but parts.csv recorded 3 on 2026-12-17. Check live, and check the polarity of the chosen LiPo.
+- [x] Radar chip in stock: BGT60TR13C, 234 at JLCPCB on 2026-12-17. Infineon marks it end of life.
+- [x] Radar decoupling: copied from Infineon's shield, UG091722 Fig 6 (p.9) and Fig 7 (p.10).
+- [x] PMW3360: lens flange 2.4 mm above the surface (Table 3, p.14), PCB 1.60 mm (Fig 4, p.6), board cutout per Fig 3
+  (p.5, built into the footprint), VDDIO 1.8 to 3.6 V (Table 3, p.14).
+- [ ] PMW3360 assembly: PixArt calls for wave soldering in a fixture that shields the sensor body, with kapton over the
+  optics (p.11). Ask JLCPCB how they will solder it.
+- [ ] PMW3360 is a JLCPCB pre-order part (0 in stock, minimum 4). 4 were pre-ordered on 2026-12-17 at about $2.40
+  each; JLCPCB confirms the price within 48 hours. Order the board once they are in the parts library.
+- [ ] LM19-LSI lenses, one per sensor: JLCPCB lists only a consignment entry (C9900232206, 0 in stock), so buy them
+  separately once the sensor price is confirmed. Check one seats flat in a printed floor pocket.
+- [x] Battery connector: XYECONN XY-S2B-PH-SM4 (C51940124, 685 in stock on 2026-12-17), a JST S2B-PH-SM4-TB
+  equivalent. Its datasheet gives the same 2.00 mm pitch and 5.75 mm pin-to-tab spacing as the JST footprint, with
+  the tabs 0.05 mm closer in, well inside the pads. JST's C295747 had none. Check the LiPo lead's
+  polarity with a meter before plugging it in: pin 1 is +BATT.
 - [ ] JLCPCB placement preview: check every part's rotation on both sides before paying (hardware/fab/README.md).
 - [ ] Compare a real display with docs/display.md before ordering the board. The board and housing assume header pin 1
   at the top edge (y = 13.93 mm on the board) and a visible area centred on the module.
