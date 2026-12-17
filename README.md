@@ -27,7 +27,7 @@ $$\Delta x \approx \frac{\lambda R}{2L} = \frac{(5\text{ mm})(20\text{ cm})}{2(2
 ## Why it works without motors
 
 The hard part is knowing where the radar was for each reading. A height error $\Delta z$ shifts the phase of
-the echo by $4\pi\,\Delta z/\lambda$, so 1 mm of wobble is about 144° and ruins the image. Sideways errors matter
+the echo by $4\pi \Delta z / \lambda$, so 1 mm of wobble is about 144° and ruins the image. Sideways errors matter
 far less.
 
 Sliding on a flat lid fixes the height, which leaves only the part a mouse sensor can measure. This table
