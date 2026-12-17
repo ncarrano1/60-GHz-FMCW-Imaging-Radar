@@ -1,213 +1,277 @@
-(footprint "Infineon_PG-VF2BGA-28-1"
+(footprint "Infineon_PG-VF2BGA-40-1"
 	(version 20241229)
 	(generator "radar_gen")
 	(layer "F.Cu")
-	(descr "Infineon PG-VF2BGA-28-1 (BGT60UTR11AIP), 0.5 mm pitch, NSMD 0.275 mm pads, datasheet V1.4 Fig 57. Antennas on the top side of the package.")
+	(descr "Infineon PG-VF2BGA-40-1 (BGT60TR13C), 6.5 x 5.0 mm, 0.5 mm pitch, 40 balls, datasheet V2.4.9 Fig 82. NSMD 0.275 mm pads. Antennas on the top side of the package.")
 	(tags "BGA radar Infineon")
 	(property "Reference" "REF**"
-		(at 0 -3.2 0)
+		(at 0 -3.6 0)
 		(layer "F.SilkS")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.15))))
-	(property "Value" "Infineon_PG-VF2BGA-28-1"
-		(at 0 3.2 0)
+	(property "Value" "Infineon_PG-VF2BGA-40-1"
+		(at 0 3.6 0)
 		(layer "F.Fab")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.15))))
 	(attr smd)
-	(fp_rect
-		(start -2.025 -2.025)
-		(end 2.025 2.025)
+	(fp_poly
+		(pts
+			(xy -2.75 2.5)
+			(xy -3.25 2)
+			(xy -3.25 -2.5)
+			(xy 3.25 -2.5)
+			(xy 3.25 2.5))
 		(stroke
 			(width 0.1)
 			(type solid))
 		(fill no)
 		(layer "F.Fab"))
 	(fp_rect
-		(start -2.3 -2.3)
-		(end 2.3 2.3)
+		(start -3.6 -2.85)
+		(end 3.6 2.85)
 		(stroke
 			(width 0.05)
 			(type solid))
 		(fill no)
 		(layer "F.CrtYd"))
 	(fp_line
-		(start -2.15 -2.15)
-		(end 2.15 -2.15)
+		(start -3.4 -2.65)
+		(end 3.4 -2.65)
 		(stroke
 			(width 0.12)
 			(type solid))
 		(layer "F.SilkS"))
 	(fp_line
-		(start -2.15 -2.15)
-		(end -2.15 2.15)
+		(start 3.4 -2.65)
+		(end 3.4 2.65)
 		(stroke
 			(width 0.12)
 			(type solid))
 		(layer "F.SilkS"))
 	(fp_line
-		(start 2.15 -2.15)
-		(end 2.15 1.6)
+		(start -3.4 -2.65)
+		(end -3.4 1.85)
 		(stroke
 			(width 0.12)
 			(type solid))
 		(layer "F.SilkS"))
 	(fp_line
-		(start -2.15 2.15)
-		(end 1.6 2.15)
+		(start -2.6 2.65)
+		(end 3.4 2.65)
 		(stroke
 			(width 0.12)
 			(type solid))
 		(layer "F.SilkS"))
 	(fp_circle
-		(center 2.45 2.45)
-		(end 2.55 2.45)
+		(center -3.75 2.95)
+		(end -3.65 2.95)
 		(stroke
 			(width 0.2)
 			(type solid))
 		(fill yes)
 		(layer "F.SilkS"))
 	(pad "A1" smd circle
-		(at 1.75 1.75)
+		(at -2.58 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "A2" smd circle
-		(at 1.25 1.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "A3" smd circle
-		(at 0.75 1.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "A4" smd circle
-		(at 0.25 1.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "A5" smd circle
-		(at -0.25 1.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "A6" smd circle
-		(at -0.75 1.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "A7" smd circle
-		(at -1.25 1.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "A8" smd circle
-		(at -1.75 1.75)
+		(at -2.58 1.67)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "B1" smd circle
-		(at 1.75 1.25)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "B8" smd circle
-		(at -1.75 1.25)
+		(at -2.08 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "C1" smd circle
-		(at 1.75 0.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "C8" smd circle
-		(at -1.75 0.75)
+		(at -1.58 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "D1" smd circle
-		(at 1.75 0.25)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "D8" smd circle
-		(at -1.75 0.25)
+		(at -1.08 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "E1" smd circle
-		(at 1.75 -0.25)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "E8" smd circle
-		(at -1.75 -0.25)
+		(at -0.58 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "F1" smd circle
-		(at 1.75 -0.75)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "F8" smd circle
-		(at -1.75 -0.75)
+		(at -0.08 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "G1" smd circle
-		(at 1.75 -1.25)
-		(size 0.275 0.275)
-		(layers "F.Cu" "F.Paste" "F.Mask")
-		(solder_mask_margin 0.05))
-	(pad "G8" smd circle
-		(at -1.75 -1.25)
+		(at 0.42 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
 	(pad "H1" smd circle
-		(at 1.75 -1.75)
+		(at 0.92 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H2" smd circle
-		(at 1.25 -1.75)
+	(pad "J1" smd circle
+		(at 1.42 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H3" smd circle
-		(at 0.75 -1.75)
+	(pad "K1" smd circle
+		(at 1.92 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H4" smd circle
-		(at 0.25 -1.75)
+	(pad "L1" smd circle
+		(at 2.42 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H5" smd circle
-		(at -0.25 -1.75)
+	(pad "M1" smd circle
+		(at 2.92 2.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H6" smd circle
-		(at -0.75 -1.75)
+	(pad "F9" smd circle
+		(at -0.08 -1.83)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H7" smd circle
-		(at -1.25 -1.75)
+	(pad "G9" smd circle
+		(at 0.42 -1.83)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(pad "H8" smd circle
-		(at -1.75 -1.75)
+	(pad "M2" smd circle
+		(at 2.92 1.67)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "M3" smd circle
+		(at 2.92 1.17)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "M4" smd circle
+		(at 2.92 0.67)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "M5" smd circle
+		(at 2.92 0.17)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "M6" smd circle
+		(at 2.92 -0.33)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "M7" smd circle
+		(at 2.92 -0.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "M9" smd circle
+		(at 2.92 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "L9" smd circle
+		(at 2.42 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "K9" smd circle
+		(at 1.92 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "J9" smd circle
+		(at 1.42 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "H9" smd circle
+		(at 0.92 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "E9" smd circle
+		(at -0.58 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "D9" smd circle
+		(at -1.08 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "C9" smd circle
+		(at -1.58 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "B9" smd circle
+		(at -2.08 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "B8" smd circle
+		(at -2.08 -1.33)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A9" smd circle
+		(at -2.58 -1.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A8" smd circle
+		(at -2.58 -1.33)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A7" smd circle
+		(at -2.58 -0.83)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A6" smd circle
+		(at -2.58 -0.33)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A5" smd circle
+		(at -2.58 0.17)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "B4" smd circle
+		(at -2.08 0.67)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A4" smd circle
+		(at -2.58 0.67)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "B3" smd circle
+		(at -2.08 1.17)
+		(size 0.275 0.275)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.05))
+	(pad "A3" smd circle
+		(at -2.58 1.17)
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
