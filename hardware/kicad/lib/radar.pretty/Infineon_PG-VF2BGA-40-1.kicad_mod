@@ -275,4 +275,11 @@
 		(size 0.275 0.275)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(solder_mask_margin 0.05))
-	(embedded_fonts no))
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/radar.3dshapes/Infineon_PG-VF2BGA-40-1.wrl"
+		(offset
+			(xyz 0 0 0))
+		(scale
+			(xyz 1 1 1))
+		(rotate
+			(xyz 0 0 0))))

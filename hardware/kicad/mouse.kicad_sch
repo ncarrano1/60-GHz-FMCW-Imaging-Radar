@@ -749,7 +749,7 @@
 				(font
 					(size 1.27 1.27))
 				(justify left)))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+		(property "Footprint" "radar:PMW3360_Breakout_Wire_Pads_1x08_P2.54mm"
 			(at 137.16 127 0)
 			(effects
 				(font
@@ -923,7 +923,7 @@
 				(font
 					(size 1.27 1.27))
 				(justify left)))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+		(property "Footprint" "radar:PMW3360_Breakout_Wire_Pads_1x08_P2.54mm"
 			(at 304.8 127 0)
 			(effects
 				(font

@@ -3267,7 +3267,7 @@
 				(font
 					(size 1.27 1.27))
 				(justify left)))
-		(property "Footprint" "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
+		(property "Footprint" "radar:Texas_X2SON-4_1x1mm_P0.65mm"
 			(at 66.04 35.56 0)
 			(effects
 				(font
@@ -3489,7 +3489,7 @@
 				(font
 					(size 1.27 1.27))
 				(justify left)))
-		(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+		(property "Footprint" "radar:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
 			(at 101.6 205.74 0)
 			(effects
 				(font

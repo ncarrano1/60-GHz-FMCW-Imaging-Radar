@@ -1,9 +1,9 @@
 ** Drc report for fmcw_radar.kicad_pcb **
-** Created on 2026-12-17T15:18:37 **
+** Created on 2026-12-17T15:36:02 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 1 DRC violations **
-[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'radar'
     Local override; warning
     @(203.9000 mm, 97.5000 mm): Footprint J1
 

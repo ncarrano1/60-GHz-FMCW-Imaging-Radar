@@ -2147,7 +2147,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
+	(footprint "radar:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9aecc5f9-7ec3-42c6-8389-d9498883990a")
 		(at 177 95.6 -90)
@@ -2627,7 +2627,7 @@
 			(uuid "533c0cda-d5cd-452f-bcb3-ee83d72ba16b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/lib/radar.3dshapes/JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3927,8 +3927,19 @@
 			(uuid "683ee462-af84-49f4-9023-5f8b63573ff0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-10-1EP_2x3mm_P0.5mm_EP0.84x2.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
+	(footprint "radar:Texas_X2SON-4_1x1mm_P0.65mm"
 		(layer "B.Cu")
 		(uuid "073ddc79-1431-4b68-8fed-29311662e2d8")
 		(at 149.4 72.6 180)
@@ -4397,7 +4408,7 @@
 			(uuid "cb2b4f75-07c0-402b-a5f4-34b6a8ac424e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/Texas_X2SON-4_1x1mm_P0.65mm.step"
+		(model "${KIPRJMOD}/lib/radar.3dshapes/Texas_X2SON-4_1x1mm_P0.65mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6784,11 +6795,11 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+	(footprint "radar:PMW3360_Breakout_Wire_Pads_1x08_P2.54mm"
 		(layer "B.Cu")
 		(uuid "101eb8fe-f35f-4d62-a525-9c00077b6aaa")
 		(at 111.11 89.44 -90)
-		(descr "Through hole straight pin header, 1x08, 2.54mm pitch, single row")
+		(descr "Wire pads for a PMW3360 breakout board, 8 holes at 2.54 mm (pin header land pattern, nothing fitted)")
 		(tags "Through hole pin header THT 1x08 2.54mm single row")
 		(property "Reference" "J5"
 			(at 0 3.071429 0)
@@ -7073,17 +7084,6 @@
 			(uuid "02330da5-0727-45af-b469-4e8fdd5feb80")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x08_P2.54mm_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "B.Cu")
@@ -8055,6 +8055,17 @@
 			(uuid "ca495c96-dc61-4bf8-a79f-7b41e5b0b799")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/radar.3dshapes/Infineon_PG-VF2BGA-40-1.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 		(layer "B.Cu")
@@ -8555,7 +8566,7 @@
 			)
 		)
 	)
-	(footprint "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+	(footprint "radar:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 		(layer "B.Cu")
 		(uuid "26bf77e7-3930-41e7-9613-2a6c479782a8")
 		(at 203.9 97.5 -90)
@@ -8955,7 +8966,7 @@
 			(uuid "7ce826f7-5e37-474e-82ba-6a408574f7ac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/lib/radar.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14813,7 +14824,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+	(footprint "radar:SW_SPDT_Shouhan_MSK12C02"
 		(layer "B.Cu")
 		(uuid "8a471d60-c8c4-49ea-9c60-f6d7968bd33a")
 		(at 205.4 62.5 -90)
@@ -15168,7 +15179,7 @@
 			(uuid "25856d98-5366-4ccd-88e8-10a17ecaaf5a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPDT_Shouhan_MSK12C02.step"
+		(model "${KIPRJMOD}/lib/radar.3dshapes/SW_SPDT_Shouhan_MSK12C02.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17557,11 +17568,11 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+	(footprint "radar:PMW3360_Breakout_Wire_Pads_1x08_P2.54mm"
 		(layer "B.Cu")
 		(uuid "ac362d53-c246-4c19-b84d-e52c5da3d7bd")
 		(at 196.89 89.44 90)
-		(descr "Through hole straight pin header, 1x08, 2.54mm pitch, single row")
+		(descr "Wire pads for a PMW3360 breakout board, 8 holes at 2.54 mm (pin header land pattern, nothing fitted)")
 		(tags "Through hole pin header THT 1x08 2.54mm single row")
 		(property "Reference" "J6"
 			(at 0 -20.851429 0)
@@ -17846,17 +17857,6 @@
 			(uuid "7feb0b8a-2fc4-4619-b419-f9de622ca0fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x08_P2.54mm_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "B.Cu")
@@ -22923,6 +22923,17 @@
 			(uuid "eed29308-47bd-488a-860e-544ff5142689")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DLH0010A_WSON-10-1EP_2.2x2mm_P0.4mm_EP0.9x1.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Inductor_SMD:L_0603_1608Metric"
 		(layer "B.Cu")
@@ -23092,7 +23103,7 @@
 			)
 		)
 	)
-	(footprint "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+	(footprint "radar:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
 		(layer "B.Cu")
 		(uuid "f6940fdd-535d-44b2-a73b-676990faf9e5")
 		(at 156.9 73.4 -90)
@@ -23276,7 +23287,7 @@
 			(uuid "1628167b-004a-47ac-9b49-fd315a01601d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm.step"
+		(model "${KIPRJMOD}/lib/radar.3dshapes/Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24315,17 +24326,6 @@
 		(at 150.5 55.5 0)
 		(layer "F.SilkS")
 		(uuid "8a9f2992-d015-4aad-a5e4-17e2427fd9a8")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 150.5 57.5 0)
-		(layer "F.SilkS")
-		(uuid "ea88c233-7504-4851-ad4f-016b6423a594")
 		(effects
 			(font
 				(size 1 1)
