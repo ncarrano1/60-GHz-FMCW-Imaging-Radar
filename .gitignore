@@ -1,0 +1,17 @@
+# Python and compiled simulation code
+__pycache__/
+*.pyc
+*.so
+*.npz
+.venv/
+
+# KiCad backups and local state
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+_autosave-*
+~*
+
+# macOS
+.DS_Store

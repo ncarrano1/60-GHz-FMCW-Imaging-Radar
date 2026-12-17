@@ -1,0 +1,92 @@
+# 60 GHz FMCW Imaging Radar
+
+A handheld radar that takes pictures of what's inside a closed box. You slide it over the lid like a
+computer mouse, and the image builds up live on its screen. There are no motors and no scanning stage.
+
+![Concept drawing](docs/images/concept.png)
+
+> **Status: design phase.** Parts are chosen and the imaging has been simulated. Nothing has been built
+> or measured yet, and every radar image in this repo is simulated.
+
+![Simulated live display](docs/images/live_display.png)
+
+## How it works
+
+A single small radar can't form an image on its own. This one takes thousands of readings while it moves,
+then combines them as if they came from one large antenna. This is called synthetic aperture radar (SAR).
+
+- **The radar** sweeps from 57.4 to 63 GHz and records the echo at each position.
+- **Two optical mouse sensors** track where the board is and how it's turned.
+- **The microcontroller** adds each reading to the image and updates the screen as you scan.
+
+The detail comes from how far you slide it, not from the size of the radar. Scanning a width $L$ at
+distance $R$ resolves about
+
+$$\Delta x \approx \frac{\lambda R}{2L} = \frac{(5\text{ mm})(20\text{ cm})}{2(21\text{ cm})} \approx 2.4\text{ mm}$$
+
+## Why it works without motors
+
+The hard part is knowing where the radar was for each reading. A height error $\Delta z$ shifts the phase of
+the echo by $4\pi\,\Delta z/\lambda$, so 1 mm of wobble is about 144° and ruins the image. Sideways errors matter
+far less.
+
+Sliding on a flat lid fixes the height, which leaves only the part a mouse sensor can measure. This table
+shows how closely each simulated image matches a motorized scan, where 1.00 is identical.
+
+| Position error | Waved in the air | Slid on a flat sheet |
+|---|---|---|
+| 0.3 mm | 0.98 | 1.00 |
+| 0.5 mm | 0.88 | 1.00 |
+| 1 mm | 0.10 | 0.99 |
+| 2 mm | 0.07 | 0.98 |
+
+![Hand-held scanning comparison](docs/images/handheld_scan.png)
+
+**Why two mouse sensors?** One sensor can't tell when your hand twists the board. In simulation, 5° of twist
+threw off its position by 30 mm. Two sensors measure the twist as well, and the image survives even when
+they disagree by 6%.
+
+![Tracking comparison](docs/images/tracking.png)
+
+## Hardware
+
+![Block diagram](docs/images/block_diagram.png)
+
+| Part | Job |
+|---|---|
+| Infineon BGT60UTR11AIP | 60 GHz radar with built-in antennas, 5.6 GHz bandwidth |
+| STM32H743VIT6 | Reads the sensors, forms the image, drives the display |
+| 2x PixArt PMW3360 | Optical mouse sensors for position and rotation |
+| 4.0" ST7796S touch display | Live image, plugs in on top |
+| USB-C, charger and 3.7 V LiPo | Portable power |
+
+The board is meant to be fully assembled by JLCPCB, apart from the plug-in display and two drop-in sensor
+lenses. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's pinout and dimensions are in
+[docs/display.md](docs/display.md).
+
+## Run the simulations
+
+You need Python 3, gcc with OpenMP, and Linux. They should also run on a Mac with gcc from Homebrew, but that
+hasn't been tested.
+
+```bash
+pip install -r requirements.txt
+python sim/handheld_scan.py    # can you skip the motors? about 2 minutes
+python sim/tracking.py         # one mouse sensor or two? about 1 minute
+```
+
+Both scripts print their results and save their figures to `docs/images`.
+
+**What the simulation leaves out:** the box lid, background reflections, signal leaking from transmitter to
+receiver, and the real antenna pattern. The target is an ideal flat metal wrench facing the radar, and the mouse
+sensor drift is an assumed value. Expect real images to be rougher.
+
+## Roadmap
+
+- [x] Simulate the imaging and the hand tracking
+- [x] Choose parts
+- [ ] Schematic
+- [ ] PCB layout
+- [ ] Order and assemble
+- [ ] Firmware: radar readout, tracking, live image
+- [ ] First real image

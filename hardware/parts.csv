@@ -1,0 +1,20 @@
+Part,Job,Qty,Source,Source part number,Availability,Checked
+BGT60UTR11AIPXUMA1,60 GHz radar,1,JLCPCB,C21230524,Pre-order,2026-12-17
+STM32H743VIT6,Microcontroller,1,JLCPCB,C114409,398 in stock,2026-12-17
+SN74AXC4T774PWR,3.3 V to 1.8 V level shifter,2,JLCPCB,C1849453,"2,413 in stock",2026-12-17
+PMW3360DM-T2QU,Optical mouse sensor,2,JLCPCB,C20612443,Pre-order,2026-12-17
+RO80000120,80 MHz radar clock,1,JLCPCB,C19173204,In stock,2026-12-17
+BQ25185DLHR,Battery charger,1,JLCPCB,C19725033,"4,925 in stock",2026-12-17
+TPS63802DLAR,3.3 V buck-boost,1,JLCPCB,C2845237,"25,229 in stock",2026-12-17
+TPS61023DRLR,5 V boost for display,1,JLCPCB,C919459,"30,063 in stock",2026-12-17
+TPS7A2018PDQNR,1.8 V regulator for radar,1,JLCPCB,C2878130,53 in stock (C36996449 is a backup),2026-12-17
+TLV70019DDCR,1.9 V regulator for mouse sensors,1,JLCPCB,C2862411,Not checked live,
+TYPE-C-31-M-12,USB-C connector,1,JLCPCB,C165948,"171,090 in stock",2026-12-17
+USBLC6-2SC6,USB ESD protection,1,JLCPCB,C2687116,Not checked live,
+XXGCCLNANF-25M,25 MHz crystal for STM32,1,JLCPCB,C124306,Not checked live,
+20021121-00010C4LF,2x5 1.27 mm ST-LINK header,1,JLCPCB,C150517,In stock,2026-12-17
+PM254-1-14-Z-8.5,1x14 2.54 mm socket for display,1,JLCPCB,C2897377,Not checked live,
+Battery connector,LiPo plug,1,JLCPCB,TBD,Not chosen,
+"Hosyond 4.0"" touch display",ST7796S SPI display,1,Amazon,TBD,Plugs in by hand,
+LM19-LSI,Lens for PMW3360,2,TBD,TBD,Drops in without solder,
+3.7 V LiPo battery,Power,1,TBD,TBD,Not chosen,
