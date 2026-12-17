@@ -5,27 +5,27 @@
   },
   "sheets": [
     [
-      "04effb09-fa39-43e4-83ae-1fc34276d933",
+      "a9d24695-a948-46fe-ac50-2d2fbbbb158d",
       "Root"
     ],
     [
-      "617bc9b2-1043-46a1-8d85-37c97cd6f765",
+      "fdd15c2a-3a99-4a6b-a11a-7200eede7061",
       "Power"
     ],
     [
-      "83c22ea5-a806-467a-b90d-c001d22d9a9e",
+      "9f70546f-e725-4ffc-b6db-add7434e2ccb",
       "STM32"
     ],
     [
-      "107eeabf-baf3-4276-9a2e-d961ca1afa4d",
+      "de21a894-e013-4509-a3e5-c0a3e42a3cf5",
       "Radar"
     ],
     [
-      "1777cb71-a753-4821-a476-386d4a7d0036",
+      "4b14c7b3-cd8a-409d-ab91-b0c299f78da3",
       "Mouse sensors"
     ],
     [
-      "07fad939-18c7-4819-b005-c3c86b3c9773",
+      "4c341391-f637-4688-ae2f-caf2813eaa9f",
       "Display"
     ]
   ]
