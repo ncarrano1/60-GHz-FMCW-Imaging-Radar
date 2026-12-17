@@ -6,15 +6,7 @@ from skimage import measure
 RES=float(sys.argv[2]) if len(sys.argv)>2 else 0.3
 OUT=sys.argv[1]
 # ---------------- dimensions (mm) ----------------
-PCB=dict(x0=0,x1=108.0,y0=0,y1=60.88,zb=11.4,zt=13.0)        # main board, raised over the two sensor breakouts
-# PMW3360 breakouts (randware.us, 23.5 x 33 mm, 1.6 mm): PCB bottom 5.80 above the surface (PMW3360 datasheet Fig 4, p.6),
-# so the lens flange sits 2.40 above it. Long side along x. Centres in housing coordinates (board y 29.44).
-BRK=dict(lx=33.0,ly=23.5,zb=5.8,zt=7.4,clr=0.2)
-BRKS=[(20.0,31.44),(88.0,31.44)]
-# Lens centre relative to the breakout centre. Not published: measure a real board and set these before printing.
-LENS_DX,LENS_DY=0.0,0.0
-LENS_MARGIN=1.5                                                 # extra room around the lens flange for that uncertainty
-DZ=PCB['zb']-5.8                                                # how far the main board rose for the breakouts
+PCB=dict(x0=0,x1=108.0,y0=0,y1=60.88,zb=5.8,zt=7.4)          # PMW3360: PCB bottom 5.80 above the surface (p.6)
 DISP_ZB=PCB['zt']+8.5+2.54                                      # 8.5 mm socket + 2.54 mm header body -> module PCB bottom
 DISP_ZT=DISP_ZB+6.45                                            # module thickness without header (docs/display.md)
 FLOOR_ZB,FLOOR_ZT=0.6,2.9                                       # base plate: lens sits 2.40 above the surface (p.10), PCB gap 2.90 (p.6)
@@ -25,7 +17,7 @@ Y0,Y1=PCB['y0']-CLR-WALL,PCB['y1']+CLR+WALL
 SPLIT_Z=DISP_ZB-0.44                                            # base / bezel parting line just under the display PCB
 TOP_Z=DISP_ZT+1.5
 HOLES=[(3.0,3.0),(105.0,3.0),(3.0,57.88),(105.0,57.88)]
-LENSES=[(bx+LENS_DX,by+LENS_DY) for bx,by in BRKS]
+LENSES=[(20.0,30.44),(88.0,30.44)]
 RADAR=(54.0,30.44)
 def BY(yb): return PCB['y1']-yb                                 # board (KiCad) y -> housing y
 # user-end parts, bottom side, from hardware/kicad/fmcw_radar.kicad_pcb (board coordinates)
@@ -92,30 +84,16 @@ cav=rrect2(X,Y,PCB['x0']-CLR,PCB['x1']+CLR,PCB['y0']-CLR,PCB['y1']+CLR,2.4)
 base=D(base,extrude(cav,Z,FLOOR_ZT,SPLIT_Z+1))
 # feet: ring around each lens aperture (PixArt "surrounding mouse feet") and four pads
 for lx,ly in LENSES:
-    ring=np.maximum(np.sqrt((X-lx)**2+(Y-ly)**2)-8.5,6.0-np.sqrt((X-lx)**2+(Y-ly)**2))
+    ring=np.maximum(np.sqrt((X-lx)**2+(Y-ly)**2)-6.5,3.6-np.sqrt((X-lx)**2+(Y-ly)**2))
     base=U(base,extrude(ring,Z,0.0,FLOOR_ZB+0.3))
 for fx,fy in ((9,9),(99,9),(9,51.9),(99,51.9),(54,4.5),(54,56.4)):
     base=U(base,cyl(X,Y,Z,fx,fy,3.2,0.0,FLOOR_ZB+0.3))
-# lens pocket (flange sits at 2.40) and optical aperture with 68.5 deg chamfer (p.10), both widened by LENS_MARGIN
-m=LENS_MARGIN
+# lens pocket (sits at 2.40) and optical aperture with 68.5 deg chamfer (p.10)
 for lx,ly in LENSES:
-    base=D(base,extrude(rrect2(X,Y,lx-10.775-m,lx+10.775+m,ly-9.6-m,ly+9.6+m,7.05),Z,LENS_Z,FLOOR_ZT+1))
+    base=D(base,extrude(rrect2(X,Y,lx-10.775,lx+10.775,ly-9.6,ly+9.6,7.05),Z,LENS_Z,FLOOR_ZT+1))
     t=np.clip((LENS_Z-Z)/(LENS_Z+0.5),0,1)
-    ap=rrect2(X,Y,lx-2.6-m-t*1.8,lx+2.6+m+t*1.8,ly-2.2-m-t*1.8,ly+2.2+m+t*1.8,2.0)
+    ap=rrect2(X,Y,lx-2.6-t*1.8,lx+2.6+t*1.8,ly-2.2-t*1.8,ly+2.2+t*1.8,2.0)
     base=D(base,extrude(ap,Z,-1,LENS_Z+0.1))
-# breakout seats: two ledges under the short edges hold the PCB bottom at 5.80 (the long edges stay clear for header
-# pins), a wall 0.2 mm outside the outline locates it, and an M2 screw with a 5 mm washer at the middle of each short
-# edge clamps it (the breakout's own holes are not dimensioned anywhere, so they are not used)
-hx_,hy_=BRK['lx']/2,BRK['ly']/2; c=BRK['clr']
-for bx,by in BRKS:
-    wall=D(rrect2(X,Y,bx-hx_-c-1.2,bx+hx_+c+1.2,by-hy_-c-1.2,by+hy_+c+1.2,2.0),rrect2(X,Y,bx-hx_-c,bx+hx_+c,by-hy_-c,by+hy_+c,1.0))
-    base=U(base,extrude(wall,Z,FLOOR_ZT-0.1,BRK['zt']+0.4))
-    for sx in (-1,1):
-        ledge=rrect2(X,Y,bx+sx*(hx_-1.6)-1.6,bx+sx*(hx_-1.6)+1.6,by-hy_+1.0,by+hy_-1.0,0.5)
-        base=U(base,extrude(ledge,Z,FLOOR_ZT-0.1,BRK['zb']))
-        cx_=bx+sx*(hx_+1.8)
-        base=U(base,cyl(X,Y,Z,cx_,by,2.7,FLOOR_ZT-0.1,BRK['zt']))
-        base=D(base,cyl(X,Y,Z,cx_,by,0.8,BRK['zb']-2.6,BRK['zt']+1))      # M2 self-tapping pilot
 # radar window: antennas radiate down from the top of the package (BGT60TR13C Fig 80, p.108); chamfered 45 deg
 rx,ry=RADAR
 t=np.clip((FLOOR_ZT-Z)/(FLOOR_ZT+0.5),0,1)
@@ -125,15 +103,18 @@ for hx,hy in HOLES:
     base=U(base,cyl(X,Y,Z,hx,hy,3.3,FLOOR_ZB,PCB['zb']))
     base=D(base,cyl(X,Y,Z,hx,hy,1.7,-1,PCB['zb']+1))
     base=D(base,cone(X,Y,Z,hx,hy,3.2,1.7,-1,FLOOR_ZB+1.7))
-# (no floor pockets needed: the raised board keeps USB-C, the switch and the display pins above the floor)
+# pockets for tall bottom-side parts and through-hole pins
+base=D(base,extrude(rrect2(X,Y,97.6,109,UY-6.4,UY+6.4,0.8),Z,FLOOR_ZT-0.7,FLOOR_ZT+1))   # USB-C shell
+base=D(base,extrude(rrect2(X,Y,101.6,109,SY-5.5,SY+5.5,0.8),Z,FLOOR_ZT-0.7,FLOOR_ZT+1))  # power switch
+base=D(base,extrude(rrect2(X,Y,0.2,3.8,11.5,49.4,0.8),Z,FLOOR_ZT-0.8,FLOOR_ZT+1))     # display socket pins
 # user-end openings.
 # USB-C: the shell front is 3.0 mm inside the outer wall face, too deep for a plug to seat through a shell-sized hole.
 # The opening takes the largest overmold the USB-C spec allows (12.35 x 6.5 mm) right through the wall, open at the
 # bottom, so the plug seats until its overmold meets the board edge (0.4 mm from the shell).
 base=D(base,extrude(rrect2(X,Y,X1-WALL-1,X1+1,UY-6.6,UY+6.6,2.0),Z,-1,UZ+3.55))
 # switch: slot for the actuator travel, inside a finger scoop that leaves the actuator 1.1 mm behind the scoop floor
-base=D(base,extrude(rrect2(X,Y,X1-WALL-1,X1+1,SY-4.4,SY+4.4,1.0),Z,3.1+DZ,6.2+DZ))
-scoop=np.maximum((np.sqrt(((Y-SY)/7.0)**2+((Z-4.65-DZ)/3.4)**2)-1.0)*3.4,(X1-1.2)-X)
+base=D(base,extrude(rrect2(X,Y,X1-WALL-1,X1+1,SY-4.4,SY+4.4,1.0),Z,3.1,6.2))
+scoop=np.maximum((np.sqrt(((Y-SY)/7.0)**2+((Z-4.65)/3.4)**2)-1.0)*3.4,(X1-1.2)-X)
 base=D(base,scoop)
 # label recess on the underside
 base=D(base,extrude(rrect2(X,Y,40,68,47,55,1.0),Z,FLOOR_ZB-0.1,FLOOR_ZB+0.4))
