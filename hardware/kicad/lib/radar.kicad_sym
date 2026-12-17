@@ -9,13 +9,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -12.7 62.23 0)
+			(at -12.7 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left)))
 		(property "Value" "BGT60TR13C"
-			(at -12.7 -62.23 0)
+			(at -12.7 -80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27))
@@ -52,8 +52,8 @@
 				(hide yes)))
 		(symbol "BGT60TR13C_0_1"
 			(rectangle
-				(start -12.7 60.96)
-				(end 12.7 -58.42)
+				(start -12.7 76.2)
+				(end 12.7 -76.2)
 				(stroke
 					(width 0.254)
 					(type default))
@@ -61,7 +61,7 @@
 					(type background))))
 		(symbol "BGT60TR13C_1_1"
 			(pin power_in line
-				(at -15.24 58.42 0)
+				(at -15.24 73.66 0)
 				(length 2.54)
 				(name "VDDD"
 					(effects
@@ -72,7 +72,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 55.88 0)
+				(at -15.24 53.34 0)
 				(length 2.54)
 				(name "VDDA"
 					(effects
@@ -83,7 +83,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 38.1 0)
+				(at -15.24 33.02 0)
 				(length 2.54)
 				(name "VDDRF"
 					(effects
@@ -94,7 +94,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 35.56 0)
+				(at -15.24 30.48 0)
 				(length 2.54)
 				(name "VDDRF"
 					(effects
@@ -105,7 +105,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 33.02 0)
+				(at -15.24 27.94 0)
 				(length 2.54)
 				(name "VDDRF"
 					(effects
@@ -116,7 +116,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 15.24 0)
+				(at -15.24 7.62 0)
 				(length 2.54)
 				(name "VDDVCO"
 					(effects
@@ -127,7 +127,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 -2.54 0)
+				(at -15.24 -12.7 0)
 				(length 2.54)
 				(name "VDDPLL"
 					(effects
@@ -138,7 +138,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at -15.24 -20.32 0)
+				(at -15.24 -33.02 0)
 				(length 2.54)
 				(name "VDDLF"
 					(effects
@@ -149,7 +149,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at -15.24 -38.1 0)
+				(at -15.24 -53.34 0)
 				(length 2.54)
 				(name "VAREF"
 					(effects
@@ -160,7 +160,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin input line
-				(at -15.24 -55.88 0)
+				(at -15.24 -73.66 0)
 				(length 2.54)
 				(name "OSC_CLK"
 					(effects
@@ -171,7 +171,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin input line
-				(at 15.24 58.42 180)
+				(at 15.24 73.66 180)
 				(length 2.54)
 				(name "CLK"
 					(effects
@@ -182,7 +182,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin input line
-				(at 15.24 55.88 180)
+				(at 15.24 71.12 180)
 				(length 2.54)
 				(name "DI"
 					(effects
@@ -193,7 +193,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin input line
-				(at 15.24 53.34 180)
+				(at 15.24 68.58 180)
 				(length 2.54)
 				(name "CS_N"
 					(effects
@@ -204,7 +204,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin bidirectional line
-				(at 15.24 50.8 180)
+				(at 15.24 66.04 180)
 				(length 2.54)
 				(name "DIO3/RST"
 					(effects
@@ -215,7 +215,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin tri_state line
-				(at 15.24 15.24 180)
+				(at 15.24 30.48 180)
 				(length 2.54)
 				(name "DO"
 					(effects
@@ -226,7 +226,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 27.94 180)
 				(length 2.54)
 				(name "IRQ"
 					(effects
@@ -237,7 +237,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin output line
-				(at 15.24 0 180)
+				(at 15.24 15.24 180)
 				(length 2.54)
 				(name "DIV_TEST"
 					(effects
@@ -248,7 +248,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin power_in line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(name "VSSD"
 					(effects
@@ -259,7 +259,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSD"
@@ -271,7 +271,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSA"
@@ -283,7 +283,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -295,7 +295,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -307,7 +307,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -319,7 +319,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -331,7 +331,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -343,7 +343,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -355,7 +355,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -367,7 +367,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -379,7 +379,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -391,7 +391,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -403,7 +403,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -415,7 +415,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -427,7 +427,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -439,7 +439,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -451,7 +451,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -463,7 +463,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -475,7 +475,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -487,7 +487,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -499,7 +499,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -511,7 +511,7 @@
 						(font
 							(size 1.27 1.27)))))
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -78.74 90)
 				(length 2.54)
 				(hide yes)
 				(name "VSSRF"
@@ -519,6 +519,241 @@
 						(font
 							(size 1.27 1.27))))
 				(number "A3"
+					(effects
+						(font
+							(size 1.27 1.27))))))
+		(embedded_fonts no))
+	(symbol "PMW3360DM-T2QU"
+		(pin_names
+			(offset 1.016))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -10.16 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "PMW3360DM-T2QU"
+			(at -10.16 -34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" "radar:PixArt_PMW3360DM-T2QU"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021016_PixArt-PMW3360DM-T2QU_C20612443.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "Optical navigation sensor with IR LED, 16-pin DIP, LM19-LSI lens"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "LCSC" "C20612443"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "ki_keywords" "mouse optical sensor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(symbol "PMW3360DM-T2QU_0_1"
+			(rectangle
+				(start -10.16 33.02)
+				(end 10.16 -30.48)
+				(stroke
+					(width 0.254)
+					(type default))
+				(fill
+					(type background))))
+		(symbol "PMW3360DM-T2QU_1_1"
+			(pin power_in line
+				(at -12.7 30.48 0)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin power_in line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "VDDIO"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin power_out line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "VDDPIX"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin passive line
+				(at -12.7 -22.86 0)
+				(length 2.54)
+				(name "LED_P"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin input line
+				(at -12.7 -27.94 0)
+				(length 2.54)
+				(name "NRESET"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin tri_state line
+				(at 12.7 30.48 180)
+				(length 2.54)
+				(name "MISO"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin input line
+				(at 12.7 27.94 180)
+				(length 2.54)
+				(name "NCS"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin input line
+				(at 12.7 25.4 180)
+				(length 2.54)
+				(name "SCLK"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin input line
+				(at 12.7 22.86 180)
+				(length 2.54)
+				(name "MOSI"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin output line
+				(at 12.7 20.32 180)
+				(length 2.54)
+				(name "MOTION"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin no_connect line
+				(at 12.7 15.24 180)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin no_connect line
+				(at 12.7 12.7 180)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin no_connect line
+				(at 12.7 10.16 180)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin no_connect line
+				(at 12.7 7.62 180)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin no_connect line
+				(at 12.7 5.08 180)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)))))
+			(pin power_in line
+				(at 0 -33.02 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27))))))
@@ -1321,6 +1556,106 @@
 				(fill
 					(type none))))
 		(symbol "VSYS_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27))))
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27))))))
+		(embedded_fonts no))
+	(symbol "+1V9"
+		(power global)
+		(pin_numbers
+			(hide yes))
+		(pin_names
+			(offset 0)
+			(hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "+1V9"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" "Power symbol creates a global label with name \"+1V9\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(symbol "+1V9_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27)
+					(xy 0 2.54))
+				(stroke
+					(width 0)
+					(type default))
+				(fill
+					(type none)))
+			(polyline
+				(pts
+					(xy 0 2.54)
+					(xy 0.762 1.27))
+				(stroke
+					(width 0)
+					(type default))
+				(fill
+					(type none)))
+			(polyline
+				(pts
+					(xy 0 0)
+					(xy 0 2.54))
+				(stroke
+					(width 0)
+					(type default))
+				(fill
+					(type none))))
+		(symbol "+1V9_1_1"
 			(pin power_in line
 				(at 0 0 90)
 				(length 0)

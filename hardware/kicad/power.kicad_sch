@@ -2721,13 +2721,13 @@
 		(dnp no)
 		(uuid "042cf42f-a37f-555a-a578-0cc97ecd817d")
 		(property "Reference" "R1"
-			(at 69.1 50.8 90)
+			(at 69.9 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify right)))
 		(property "Value" "5.1k"
-			(at 72.529 50.8 90)
+			(at 73.329 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27))
@@ -3660,7 +3660,7 @@
 				(font
 					(size 1.27 1.27))
 				(justify left)))
-		(property "Value" "LiPo (JST PH 2P)"
+		(property "Value" "LiPo PH2.0 2P"
 			(at 301.89 58.42 0)
 			(effects
 				(font
@@ -3684,7 +3684,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "LCSC" "C295747"
+		(property "LCSC" "C51940124"
 			(at 299.72 55.88 0)
 			(effects
 				(font
