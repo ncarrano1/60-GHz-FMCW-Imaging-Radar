@@ -398,6 +398,14 @@
       },
       {
         "netclass": "Power",
+        "pattern": "*/VDDD"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/VDD_OSC"
+      },
+      {
+        "netclass": "Power",
         "pattern": "*/VCAP*"
       },
       {
