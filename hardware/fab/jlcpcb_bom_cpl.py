@@ -8,7 +8,7 @@ Positions are relative to the board's drill/place origin (its lower-left corner)
 Gerbers and drill files use. Rotations are KiCad's: check them in JLCPCB's placement preview.
 
 Footprints marked "Exclude from BOM" or "Exclude from position files" are left out of both files. That covers the
-test points, fiducials and holes.
+test points, fiducials and holes, and J5/J6, the wire pads for the two PMW3360 sensor breakouts.
 """
 import csv
 import re
