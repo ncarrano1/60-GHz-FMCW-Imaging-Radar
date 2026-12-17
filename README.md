@@ -50,6 +50,11 @@ they disagree by 6%.
 
 ## Hardware
 
+![Rendered handheld unit](docs/images/system_render.png)
+
+*Rendered from the KiCad board, the housing model and simple models of the display, sensor breakouts and battery: not
+a photo. The screen shows the simulated scan image.*
+
 ![Block diagram](docs/images/block_diagram.png)
 
 | Part | Job |
@@ -63,6 +68,15 @@ they disagree by 6%.
 The board is meant to be assembled by JLCPCB, apart from the plug-in display and the two mouse-sensor breakout
 boards, which are wired in by hand. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's
 pinout and dimensions are in [docs/display.md](docs/display.md).
+
+Exploded view, bottom to top: base with the radar window and sensor pockets, lenses, sensor breakouts, main board,
+battery, spacers, display and bezel. Below it, both sides of the board. All rendered, not photographed.
+
+![Exploded view, rendered](docs/images/system_exploded.png)
+
+![Board, chip side, rendered](docs/images/board_render_bottom.png)
+
+![Board, display side, rendered](docs/images/board_render_top.png)
 
 The simulations below model the radar the board first used, the BGT60UTR11AIP: 57.4 to 63 GHz, one receive channel.
 The BGT60TR13C sweeps 58 to 63.5 GHz, so range resolution is about 2% coarser; the simulations have not been rerun.
