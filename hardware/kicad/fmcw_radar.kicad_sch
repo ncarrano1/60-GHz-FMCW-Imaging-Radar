@@ -1,0 +1,175 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ade5024a-1828-4342-8ea5-18fbb883552e")
+	(paper "A4")
+	(title_block
+		(title "60 GHz FMCW imaging radar: top level")
+		(date "2026-12-17")
+		(rev "A (draft)")
+		(company "60 GHz FMCW Imaging Radar")
+		(comment 1 "Draft for review. Not built or tested."))
+	(lib_symbols)
+	(text "Hand-slid 60 GHz FMCW imaging radar. See README.md and CLAUDE.md.\n\nSheets: Power, STM32, Radar, Mouse sensors, Display. Sheets connect through global labels.\nEvery part carries its JLCPCB/LCSC number in the LCSC field.\n\nDraft for review: nothing has been built or measured."
+		(exclude_from_sim no)
+		(at 25.4 127 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left top))
+		(uuid "0c424f29-bbcb-4102-8dd4-4d757e416fa0"))
+	(sheet
+		(at 25.4 50.8)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "7d85fab8-4a54-46d9-8b56-9e07780eac65")
+		(property "Sheetname" "Power"
+			(at 25.4 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 92.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "fmcw_radar"
+				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+					(page "2")))))
+	(sheet
+		(at 101.6 50.8)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "b8afc125-7039-4890-90c5-866a6ec81f46")
+		(property "Sheetname" "STM32"
+			(at 101.6 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "stm32.kicad_sch"
+			(at 101.6 92.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "fmcw_radar"
+				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+					(page "3")))))
+	(sheet
+		(at 177.8 50.8)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "cb09035b-8cbb-4e02-b8bb-0df14c2fb91f")
+		(property "Sheetname" "Radar"
+			(at 177.8 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "radar.kicad_sch"
+			(at 177.8 92.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "fmcw_radar"
+				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+					(page "4")))))
+	(sheet
+		(at 254 50.8)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "ad8a8f74-ed05-47e2-a630-8491ee4f66e4")
+		(property "Sheetname" "Mouse sensors"
+			(at 254 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "mouse.kicad_sch"
+			(at 254 92.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "fmcw_radar"
+				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+					(page "5")))))
+	(sheet
+		(at 330.2 50.8)
+		(size 60.96 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "8ffb1544-a7d5-4adb-a53e-e743bcc88921")
+		(property "Sheetname" "Display"
+			(at 330.2 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "display.kicad_sch"
+			(at 330.2 92.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "fmcw_radar"
+				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+					(page "6")))))
+	(sheet_instances
+		(path "/"
+			(page "1")))
+)

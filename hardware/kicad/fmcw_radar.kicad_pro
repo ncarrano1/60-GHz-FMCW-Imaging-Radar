@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "filename": "fmcw_radar.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "ade5024a-1828-4342-8ea5-18fbb883552e",
+      "Root"
+    ],
+    [
+      "7d85fab8-4a54-46d9-8b56-9e07780eac65",
+      "Power"
+    ],
+    [
+      "b8afc125-7039-4890-90c5-866a6ec81f46",
+      "STM32"
+    ],
+    [
+      "cb09035b-8cbb-4e02-b8bb-0df14c2fb91f",
+      "Radar"
+    ],
+    [
+      "ad8a8f74-ed05-47e2-a630-8491ee4f66e4",
+      "Mouse sensors"
+    ],
+    [
+      "8ffb1544-a7d5-4adb-a53e-e743bcc88921",
+      "Display"
+    ]
+  ]
+}
