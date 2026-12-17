@@ -56,12 +56,12 @@ they disagree by 6%.
 |---|---|
 | Infineon BGT60TR13C | 60 GHz radar with built-in antennas (1 TX, 3 RX), 5.5 GHz bandwidth |
 | STM32H743VIT6 | Reads the sensors, forms the image, drives the display |
-| 2x PixArt PMW3360 | Optical mouse sensors for position and rotation |
+| 2x PixArt PMW3360 breakout boards | Optical mouse sensors for position and rotation, in the housing floor |
 | 4.0" ST7796S touch display | Live image, plugs in on top |
 | USB-C, charger and 3.7 V LiPo | Portable power |
 
-The board is meant to be fully assembled by JLCPCB, apart from the plug-in display and two drop-in sensor
-lenses. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's
+The board is meant to be assembled by JLCPCB, apart from the plug-in display and the two mouse-sensor breakout
+boards, which are wired in by hand. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's
 pinout and dimensions are in [docs/display.md](docs/display.md).
 
 The simulations below model the radar the board first used, the BGT60UTR11AIP: 57.4 to 63 GHz, one receive channel.
@@ -91,6 +91,6 @@ sensor drift is an assumed value. Expect real images to be rougher.
 - [x] Schematic (draft, in review): [hardware/kicad](hardware/kicad)
 - [x] PCB layout (draft, in review): 4 layers, same outline as the display. Fab files in [hardware/fab](hardware/fab)
 - [x] Housing, first pass: [mechanical/housing](mechanical/housing)
-- [ ] Order and assemble (the PMW3360 sensors are pre-ordered at JLCPCB, 2026-12-17)
+- [ ] Order and assemble
 - [ ] Firmware: radar readout, tracking, live image
 - [ ] First real image
