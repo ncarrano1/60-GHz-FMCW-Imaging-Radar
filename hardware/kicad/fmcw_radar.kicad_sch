@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "ade5024a-1828-4342-8ea5-18fbb883552e")
+	(uuid "04effb09-fa39-43e4-83ae-1fc34276d933")
 	(paper "A4")
 	(title_block
 		(title "60 GHz FMCW imaging radar: top level")
@@ -18,7 +18,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify left top))
-		(uuid "0c424f29-bbcb-4102-8dd4-4d757e416fa0"))
+		(uuid "9ffa4151-40ec-406b-9960-1e674cb7b456"))
 	(sheet
 		(at 25.4 50.8)
 		(size 60.96 40.64)
@@ -32,7 +32,7 @@
 			(type solid))
 		(fill
 			(color 0 0 0 0))
-		(uuid "7d85fab8-4a54-46d9-8b56-9e07780eac65")
+		(uuid "617bc9b2-1043-46a1-8d85-37c97cd6f765")
 		(property "Sheetname" "Power"
 			(at 25.4 50.1 0)
 			(effects
@@ -47,7 +47,7 @@
 				(justify left top)))
 		(instances
 			(project "fmcw_radar"
-				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+				(path "/04effb09-fa39-43e4-83ae-1fc34276d933"
 					(page "2")))))
 	(sheet
 		(at 101.6 50.8)
@@ -62,7 +62,7 @@
 			(type solid))
 		(fill
 			(color 0 0 0 0))
-		(uuid "b8afc125-7039-4890-90c5-866a6ec81f46")
+		(uuid "83c22ea5-a806-467a-b90d-c001d22d9a9e")
 		(property "Sheetname" "STM32"
 			(at 101.6 50.1 0)
 			(effects
@@ -77,7 +77,7 @@
 				(justify left top)))
 		(instances
 			(project "fmcw_radar"
-				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+				(path "/04effb09-fa39-43e4-83ae-1fc34276d933"
 					(page "3")))))
 	(sheet
 		(at 177.8 50.8)
@@ -92,7 +92,7 @@
 			(type solid))
 		(fill
 			(color 0 0 0 0))
-		(uuid "cb09035b-8cbb-4e02-b8bb-0df14c2fb91f")
+		(uuid "107eeabf-baf3-4276-9a2e-d961ca1afa4d")
 		(property "Sheetname" "Radar"
 			(at 177.8 50.1 0)
 			(effects
@@ -107,7 +107,7 @@
 				(justify left top)))
 		(instances
 			(project "fmcw_radar"
-				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+				(path "/04effb09-fa39-43e4-83ae-1fc34276d933"
 					(page "4")))))
 	(sheet
 		(at 254 50.8)
@@ -122,7 +122,7 @@
 			(type solid))
 		(fill
 			(color 0 0 0 0))
-		(uuid "ad8a8f74-ed05-47e2-a630-8491ee4f66e4")
+		(uuid "1777cb71-a753-4821-a476-386d4a7d0036")
 		(property "Sheetname" "Mouse sensors"
 			(at 254 50.1 0)
 			(effects
@@ -137,7 +137,7 @@
 				(justify left top)))
 		(instances
 			(project "fmcw_radar"
-				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+				(path "/04effb09-fa39-43e4-83ae-1fc34276d933"
 					(page "5")))))
 	(sheet
 		(at 330.2 50.8)
@@ -152,7 +152,7 @@
 			(type solid))
 		(fill
 			(color 0 0 0 0))
-		(uuid "8ffb1544-a7d5-4adb-a53e-e743bcc88921")
+		(uuid "07fad939-18c7-4819-b005-c3c86b3c9773")
 		(property "Sheetname" "Display"
 			(at 330.2 50.1 0)
 			(effects
@@ -167,7 +167,7 @@
 				(justify left top)))
 		(instances
 			(project "fmcw_radar"
-				(path "/ade5024a-1828-4342-8ea5-18fbb883552e"
+				(path "/04effb09-fa39-43e4-83ae-1fc34276d933"
 					(page "6")))))
 	(sheet_instances
 		(path "/"

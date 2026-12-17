@@ -1,4 +1,4 @@
-ERC report (2026-12-17T03:32:09, Encoding UTF8)
+ERC report (2026-12-17T03:54:59, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -10,12 +10,12 @@ Report includes: Errors, Warnings, Exclusions
 ***** Sheet /Radar/
 [pin_to_pin]: Pins of type Bidirectional and Power output are connected
     ; warning
-    @(233.68 mm, 213.36 mm): Symbol U9 Pin 12 [B3, Bidirectional, Line]
-    @(132.08 mm, 30.48 mm): Symbol #FLG002 Pin 1 [Power output, Line]
+    @(187.96 mm, 121.92 mm): Symbol U9 Pin 12 [B3, Bidirectional, Line]
+    @(101.60 mm, 30.48 mm): Symbol #FLG002 Pin 1 [Power output, Line]
 [pin_to_pin]: Pins of type Bidirectional and Power output are connected
     ; warning
-    @(233.68 mm, 215.90 mm): Symbol U9 Pin 11 [B4, Bidirectional, Line]
-    @(132.08 mm, 30.48 mm): Symbol #FLG002 Pin 1 [Power output, Line]
+    @(187.96 mm, 124.46 mm): Symbol U9 Pin 11 [B4, Bidirectional, Line]
+    @(101.60 mm, 30.48 mm): Symbol #FLG002 Pin 1 [Power output, Line]
 
 ***** Sheet /Mouse sensors/
 
