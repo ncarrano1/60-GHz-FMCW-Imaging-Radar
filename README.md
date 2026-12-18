@@ -5,8 +5,10 @@ computer mouse, and the image builds up live on its screen. There are no motors 
 
 ![Concept drawing](docs/images/concept.png)
 
-> **Status: design phase.** The schematic, a routed PCB layout with JLCPCB fab files, and a 3D-printable housing are
-> drafted and waiting for review. Nothing has been built or measured yet, and every radar image in this repo is simulated.
+> **Status: quoted, not yet ordered.** The schematic, a routed 4-layer PCB with JLCPCB fab files and a 3D-printable
+> housing are drafted. JLCPCB has quoted the board, and its parts placement has been checked in their preview. A few
+> checks remain before ordering, such as measuring a real display. Nothing has been built or measured yet, and every
+> radar image in this repo is simulated.
 
 ![Simulated live display](docs/images/live_display.png)
 
@@ -15,7 +17,7 @@ computer mouse, and the image builds up live on its screen. There are no motors 
 A single small radar can't form an image on its own. This one takes thousands of readings while it moves,
 then combines them as if they came from one large antenna. This is called synthetic aperture radar (SAR).
 
-- **The radar** sweeps from 57.4 to 63 GHz and records the echo at each position.
+- **The radar** sweeps from 58 to 63.5 GHz and records the echo at each position.
 - **Two optical mouse sensors** track where the board is and how it's turned.
 - **The microcontroller** adds each reading to the image and updates the screen as you scan.
 
@@ -82,10 +84,21 @@ battery, spacers, display and bezel. Below it, both sides of the board. All rend
 
 ![Board, display side, rendered](docs/images/board_render_top.png)
 
-The simulations below model the radar the board first used, the BGT60UTR11AIP: 57.4 to 63 GHz, one receive channel.
-The BGT60TR13C sweeps 58 to 63.5 GHz, so range resolution is about 2% coarser; the simulations have not been rerun.
+## What's in this repo
+
+| Folder | Contents |
+|---|---|
+| [hardware/kicad](hardware/kicad) | KiCad 10 schematic (five sheets), board, project library with 3D models, schematic and layout PDFs |
+| [hardware/fab](hardware/fab) | Gerbers, drill files, JLCPCB BOM and placement files, order settings and the quote |
+| [hardware/parts.csv](hardware/parts.csv) | Main parts with their sources and stock when checked |
+| [mechanical/housing](mechanical/housing) | Housing script and printable 3MF files: base, bezel, spacers |
+| [sim](sim) | Imaging and tracking simulations |
+| [docs](docs) | Display notes, diagrams and the figures and renders used here |
 
 ## Run the simulations
+
+The simulations model the radar the board first used, the BGT60UTR11AIP: 57.4 to 63 GHz, one receive channel.
+The BGT60TR13C sweeps 58 to 63.5 GHz, so range resolution is about 2% coarser; the simulations have not been rerun.
 
 You need Python 3, gcc with OpenMP, and Linux. They should also run on a Mac with gcc from Homebrew, but that
 hasn't been tested.
@@ -109,6 +122,6 @@ sensor drift is an assumed value. Expect real images to be rougher.
 - [x] Schematic (draft, in review): [hardware/kicad](hardware/kicad)
 - [x] PCB layout (draft, in review): 4 layers, same outline as the display. Fab files in [hardware/fab](hardware/fab)
 - [x] Housing, first pass: [mechanical/housing](mechanical/housing)
-- [ ] Order and assemble
+- [ ] Order and assemble: quoted at JLCPCB (2026-12-17) and placement checked; the sensor breakouts come from eBay
 - [ ] Firmware: radar readout, tracking, live image
 - [ ] First real image
