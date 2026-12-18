@@ -69,6 +69,10 @@ The board is meant to be assembled by JLCPCB, apart from the plug-in display and
 boards, which are wired in by hand. Part numbers are in [hardware/parts.csv](hardware/parts.csv), and the display's
 pinout and dimensions are in [docs/display.md](docs/display.md).
 
+Cost so far (quoted 17 December 2026, before shipping): $292.02 from JLCPCB for 5 boards with 2 assembled, plus $50
+for the two sensor breakouts. The display, battery and housing are extra. Breakdown in
+[hardware/fab/README.md](hardware/fab/README.md#quote).
+
 Exploded view, bottom to top: base with the radar window and sensor pockets, lenses, sensor breakouts, main board,
 battery, spacers, display and bezel. Below it, both sides of the board. All rendered, not photographed.
 

@@ -30,6 +30,38 @@ Every file uses the same origin, the board's lower-left corner.
 J5 and J6 are plated holes for the sensor-breakout wires. Nothing is fitted there, so they are not in the BOM or
 placement file.
 
+## Quote
+
+JLCPCB's quote on 17 December 2026 for these files, signed in, before shipping. Nothing has been ordered.
+
+Settings: 5 boards, 2 of them assembled (Standard PCBA, both sides), 4 layers, 1.6 mm, green, ENIG, plugged vias,
+order number removed, edge rails added by JLCPCB.
+
+| Item | Price |
+|---|---|
+| **Bare boards (5)** | **$47.30** |
+| Engineering fee | $25.00 |
+| ENIG finish | $17.50 |
+| Board | $4.80 |
+| **Assembly (2 boards)** | **$244.72** |
+| Parts, 42 lines for 2 boards (radar $37.95, STM32 $22.47) | $85.71 |
+| Feeder loading for extended parts | $63.55 |
+| Setup | $51.50 |
+| Stencil | $16.54 |
+| Assembly fixture | $16.54 |
+| X-ray inspection (radar BGA) | $3.30 |
+| SMT placement, hand soldering, packaging | $7.58 |
+| **Total** | **$292.02** |
+
+Build time: 3-4 days for the boards and 5-6 days for assembly (4-5 days for $49.63 more, 3-4 days for $99.25
+more). The order weighs about 615 g; shipping is added at checkout.
+
+Not from JLCPCB: the two PMW3360 sensor breakout boards, $50 for the pair, which equips one unit. The display, the
+LiPo and the housing are not priced yet.
+
+Swapping the extended passives (27 pF, 470 nF, 150 ohm, 18k, 604 ohm, 511k, 91k, 732k) for JLCPCB basic parts would
+cut most of the feeder-loading fee.
+
 ## Check before paying
 
 - The board carries no order-number marker. In JLCPCB's order form, choose to remove the order number (this can cost

@@ -2,7 +2,7 @@ Part,Job,Qty,Source,Source part number,Availability,Checked
 BGT60TR13CE6327XUMA1,60 GHz radar,1,JLCPCB,C3606641,234 in stock,2026-12-17
 STM32H743VIT6,Microcontroller,1,JLCPCB,C114409,398 in stock,2026-12-17
 SN74AXC4T774PWR,3.3 V to 1.8 V level shifter,2,JLCPCB,C1849453,"2,413 in stock",2026-12-17
-PMW3360 Breakout Board (randware.us),Optical mouse sensor with LM19-LSI lens fitted,2,randware.us or eBay (seller trentrand),-,"More than 10 in stock, ships from Arizona, est. 4-9 days; wired in by hand. JLCPCB cancelled a PMW3360DM-T2QU (C20612443) pre-order: could not source it",2026-12-17
+PMW3360 Breakout Board (randware.us),Optical mouse sensor with LM19-LSI lens fitted,2,randware.us or eBay (seller trentrand),-,"$50 for the pair. More than 10 in stock, ships from Arizona, est. 4-9 days; wired in by hand. JLCPCB cancelled a PMW3360DM-T2QU (C20612443) pre-order: could not source it",2026-12-17
 7X80000600 (TXC),80 MHz radar clock,1,JLCPCB,C5203597,"1,995 in stock",2026-12-17
 MPZ1608S601ATA00 (TDK),Radar supply ferrite (600 ohm 1 A),7,JLCPCB,C107335,"803,985 in stock",2026-12-17
 BQ25185DLHR,Battery charger,1,JLCPCB,C19725033,"4,925 in stock",2026-12-17
