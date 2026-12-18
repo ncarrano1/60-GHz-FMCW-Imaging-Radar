@@ -123,7 +123,9 @@ Check these against the datasheets before ordering:
   equivalent. Its datasheet gives the same 2.00 mm pitch and 5.75 mm pin-to-tab spacing as the JST footprint, with
   the tabs 0.05 mm closer in, well inside the pads. JST's C295747 had none. Check the LiPo lead's
   polarity with a meter before plugging it in: pin 1 is +BATT.
-- [ ] JLCPCB placement preview: check every part's rotation on both sides before paying (hardware/fab/README.md).
+- [x] JLCPCB placement preview: the placement file corrects for JLCPCB's footprint orientations and centres
+  (hardware/fab/jlcpcb_bom_cpl.py); checked part by part in the preview on 2026-12-17. Only J2 can't be checked
+  there (no model in JLCPCB's library), so JLCPCB places it by hand.
 - [ ] Compare a real display with docs/display.md before ordering the board. The board and housing assume header pin 1
   at the top edge (y = 13.93 mm on the board) and a visible area centred on the module.
 - [ ] The simulations model one RX channel, as on the BGT60UTR11AIP. The BGT60TR13C has three; one is enough to

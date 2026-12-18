@@ -23,7 +23,7 @@ Every file uses the same origin, the board's lower-left corner.
 | Stackup | JLCPCB's standard 4-layer stackup. No impedance control is needed: USB runs at full speed (12 Mbit/s) |
 | Narrowest track | 0.125 mm, only where traces enter fine-pitch pins. Everything else is 0.15 mm or wider |
 | Narrowest gap | 0.12 mm, between U7's own pads (1 x 1 mm X2SON). At least 0.127 mm (the default gap) elsewhere, 0.15 mm around power |
-| Vias | 0.3 mm drill, the smallest drill at JLCPCB's standard price. 0.45 mm pad on signals, 0.6 mm on power and ground. Tented |
+| Vias | 0.3 mm drill, the smallest drill at JLCPCB's standard price. 0.45 mm pad on signals, 0.6 mm on power and ground. Plugged (JLCPCB's only covered option on 4-layer boards) |
 | Surface finish | ENIG. The 0.5 mm pitch BGA and LQFP need flat pads |
 | Assembly | Both sides. Top: J2 and J3 (SMD) and J4 (through-hole display socket). Bottom: 100 SMD parts |
 
@@ -34,9 +34,10 @@ placement file.
 
 - The board carries no order-number marker. In JLCPCB's order form, choose to remove the order number (this can cost
   extra); otherwise JLCPCB prints it wherever it likes, possibly in the battery bay or the test-point labels.
-- Check every part's position and rotation in JLCPCB's placement preview, on both sides. The file uses KiCad's
-  angles, and KiCad and JLCPCB disagree on the zero angle of some packages (SOT-23, TSSOP, LQFP, the USB-C receptacle,
-  the radar BGA).
+- The placement file already allows for how JLCPCB orients and centres its own footprints (rules and per-package
+  offsets in `jlcpcb_bom_cpl.py`). Checked in JLCPCB's placement preview on 2026-12-17: every IC, connector and crystal
+  sits on its pads with pin 1 on the board's pin-1 mark. Look again if a part changes. J2 (XYECONN C51940124) has no
+  model in JLCPCB's library yet, so JLCPCB places it by hand: check it in the DFM review (pin 1 is +BATT).
 - U6 (BGT60TR13C) is a 0.5 mm pitch BGA and needs X-ray inspection.
 - SW1's actuator sticks out 0.3 mm past the board edge, and J1, J4, SW1, U5, C16, C51, R5, R10 and R19 sit within
   3 mm of an edge. JLCPCB may ask to add edge rails.
