@@ -121,7 +121,12 @@ sensor drift is an assumed value. Expect real images to be rougher.
 - [x] Choose parts
 - [x] Schematic (draft, in review): [hardware/kicad](hardware/kicad)
 - [x] PCB layout (draft, in review): 4 layers, same outline as the display. Fab files in [hardware/fab](hardware/fab)
+- [x] 3D board render, with a model for every fitted part: [chip side](docs/images/board_render_bottom.png),
+  [display side](docs/images/board_render_top.png)
 - [x] Housing, first pass: [mechanical/housing](mechanical/housing)
-- [ ] Order and assemble: quoted at JLCPCB (2026-12-17) and placement checked; the sensor breakouts come from eBay
+- [x] System render with the housing, display, sensor breakouts and battery: [assembled](docs/images/system_render.png),
+  [exploded](docs/images/system_exploded.png)
+- [x] JLCPCB quote and placement check: $292.02 for 5 boards with 2 assembled ([breakdown](hardware/fab/README.md#quote))
+- [ ] Order and assemble (the sensor breakouts come from eBay)
 - [ ] Firmware: radar readout, tracking, live image
 - [ ] First real image
